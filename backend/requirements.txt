@@ -1,0 +1,10 @@
+Django>=5.1,<5.3
+djangorestframework>=3.15,<4
+django-cors-headers>=4.4,<5
+requests>=2.32,<3
+timezonefinder>=6.5,<10
+whitenoise>=6.7,<7
+gunicorn>=22,<28
+dj-database-url>=2.2,<4
+python-dotenv>=1.0,<2
+psycopg[binary]>=3.2,<4
